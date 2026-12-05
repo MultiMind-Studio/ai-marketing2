@@ -41,6 +41,17 @@
   --color-chart-teal:   #A3C7C7;  /* additional accent */
   --color-chart-green:  #779389;  /* additional accent */
 
+  /* Ink (lines 1.5pt, arrows, icons, coloured labels) and light tints (card and
+   * box backgrounds) for each chart colour. design.md, Charts and diagrams in
+   * PowerPoint. Silver uses the cool-gray ink; both use the neutral tint. */
+  --color-chart-blue-ink:   #3F6C90;  --color-chart-blue-tint:   #F0F5F9;
+  --color-chart-cyan-ink:   #3A87A0;  --color-chart-cyan-tint:   #F1F9FB;
+  --color-chart-teal-ink:   #5E8F8F;  --color-chart-teal-tint:   #F6FAFA;
+  --color-chart-green-ink:  #55716A;  --color-chart-green-tint:  #F4F7F6;
+  --color-chart-gray-ink:   #6E8494;  --color-chart-gray-tint:   #F5F5F5;
+  --color-chart-silver-ink: #6E8494;  --color-chart-silver-tint: #F5F5F5;
+  --color-red-ink:          #C42233;  --color-red-tint:          #FDF1F2;  /* emphasis only, never a series */
+
   /* ────────────────────────────────────────────────────────────
    * Color — UI state palette (web/app only; semantic, not decorative).
    * Note: --color-error is NOT the same as --color-balluff-red.

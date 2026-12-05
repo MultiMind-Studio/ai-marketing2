@@ -143,6 +143,65 @@ icon. Balluff Red and the destructive-error red are *not* interchangeable
 brand-source revision documents official UI state colors, those override
 this table.
 
+## Charts and diagrams in PowerPoint
+
+These rules came out of building native PowerPoint diagrams for Balluff decks
+and judging them slide by slide. They apply to native charts (Insert > Chart)
+and to diagrams drawn from shapes. The brand surface of the slide (title,
+logo, background) stays achromatic plus red; the chart or diagram on it uses
+the data-visualization palette.
+
+Two kinds of rule follow. The first three bullets protect the brand: hold to
+them. The rest are tested defaults: start there, and try something else when
+it makes a chart clearer. If an experiment works, share it so it can become
+the default.
+
+- **A color has to mean something.** A shape, line or series gets a hue only
+  if it marks a difference the audience could say out loud: today vs.
+  planned, ours vs. theirs, this year vs. last. Items that are simply peers
+  stay neutral gray. The rule cuts both ways: a real difference left in gray
+  is as much a mistake as decorative color.
+- **Red is never a data series.** Red is emphasis: the one bar, box or callout
+  the slide is about. Everything else comes from the data-viz palette or the
+  grays.
+- **No traffic lights.** Status and sequence (done, in progress, next, later;
+  year 1, 2, 3) are lighter and darker shades of one hue, with the furthest
+  along the deepest. Never green, amber and red: those are reserved for
+  software UI states.
+- **The slide title is the argument.** The title states the conclusion; the
+  chart or diagram proves it. A chart does not need its own title.
+- **One hue family per deck, by default.** Diagrams use steel blue in every
+  section of a deck; sections are told apart by their content, not by
+  rotating colors. The other palette colors are for charts with several
+  series that must be told apart, and for a diagram that genuinely needs a
+  second hue.
+- **Fills, lines and text use different values.** The palette colors are pale
+  on purpose: they work as fills but vanish as thin lines and small text. Use
+  each color's darker ink for lines (1.5 pt), arrows, icons and colored
+  labels, and its light tint for card and box backgrounds.
+- **Icons stay small, at label size, beside a label and never instead of
+  one.**
+
+| Color                    | Fill (bars, areas, shapes) | Ink (lines, arrows, icons, labels) | Light tint (card backgrounds) |
+|---------------------------|----------------------------|------------------------------------|-------------------------------|
+| Steel blue (default)      | #6A9DC6                    | #3F6C90                            | #F0F5F9                       |
+| Cyan                      | #70BFD7                    | #3A87A0                            | #F1F9FB                       |
+| Teal / sage               | #A3C7C7                    | #5E8F8F                            | #F6FAFA                       |
+| Muted green               | #779389                    | #55716A                            | #F4F7F6                       |
+| Cool gray                 | #94A7B4                    | #6E8494                            | #F5F5F5 (neutral)             |
+| Silver                    | #BCBCBC                    | use the cool gray ink              | #F5F5F5                       |
+| Balluff Red (emphasis only) | #E73446                  | #C42233 (small red text on white)  | #FDF1F2                       |
+
+**Native chart settings.** Starting points, not rules: they follow from the
+neutral palette and the flat style above rather than from judged builds, so
+experiment freely:
+
+- Chart text in Arial, secondary text gray #6B6B6A; values and labels that
+  matter in #414140 or #1D1D1B.
+- Gridlines and axis lines as hairlines in border gray #E6E6E6, or none.
+- Label series directly on the chart where they fit, instead of a legend.
+- No 3D, shadows, gradients or chart styles from the PowerPoint gallery.
+
 ## Typography
 
 Roboto Flex is the Balluff typeface. Use it on every surface that can load or

@@ -44,7 +44,17 @@
     "data_viz": {
       "scope": "Information design in any medium: charts, diagrams, dashboards, KPIs, system explainers, illustrated or animated architecture, video. Use it whenever a hue encodes a distinction the viewer can state aloud (this system vs that one, data vs structure, before vs after). Never brand-surface, button, or decorative background. Intentionally desaturated. Red stays the emphasis, never a data series.",
       "steel_blue": "#6A9DC6", "cyan": "#70BFD7", "cool_gray": "#94A7B4",
-      "silver": "#BCBCBC", "teal_sage": "#A3C7C7", "muted_green": "#779389"
+      "silver": "#BCBCBC", "teal_sage": "#A3C7C7", "muted_green": "#779389",
+      "ink": {
+        "note": "Darker values for lines (1.5 pt), arrows, icons and coloured labels; the palette colours are fills and vanish as thin lines. See design.md, Charts and diagrams in PowerPoint.",
+        "steel_blue": "#3F6C90", "cyan": "#3A87A0", "teal_sage": "#5E8F8F", "muted_green": "#55716A",
+        "cool_gray": "#6E8494", "silver": "#6E8494", "balluff_red": "#C42233"
+      },
+      "tint": {
+        "note": "Light tints for card and box backgrounds behind a chart or diagram.",
+        "steel_blue": "#F0F5F9", "cyan": "#F1F9FB", "teal_sage": "#F6FAFA", "muted_green": "#F4F7F6",
+        "cool_gray": "#F5F5F5", "silver": "#F5F5F5", "balluff_red": "#FDF1F2"
+      }
     },
     "ui_state": {
       "scope": "Web/app interactive states only; semantic, not decorative. NOT interchangeable with Balluff Red.",
